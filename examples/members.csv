@@ -1,0 +1,5 @@
+member_id,name,phone,joined_on,weekly_deposit,shares,status
+M01,Rahima Begum,01711000001,2026-11-06,500,1,active
+M02,Karim Uddin,01822000002,2026-11-06,500,1,active
+M03,Nusrat Jahan,01933000003,2026-11-06,1000,2,active
+M04,Delwar Hossain,01644000004,2026-11-06,500,1,active
