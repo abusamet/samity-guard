@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "samity-guard"
+version = "0.1.0"
+description = "Offline audit for Bangladesh samity (somiti) savings circles: deposit arrears, duplicate receipts, overdue loans, kitty balance and profit share."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Abu Samet Ibna Haque" }]
+keywords = ["bangladesh", "samity", "somiti", "savings", "microfinance", "audit"]
+dependencies = []
+
+[project.scripts]
+samity-guard = "samity_guard.cli:main"
+
+[tool.setuptools]
+packages = ["samity_guard"]
