@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a1628"/><stop offset="1" stop-color="#12294d"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" fill="url(#bg)"/>
+  <circle cx="1060" cy="60" r="150" fill="#c9a227" opacity="0.12"/>
+  <circle cx="120" cy="290" r="110" fill="#2dd4bf" opacity="0.10"/>
+  <text x="70" y="128" font-family="Segoe UI, Arial, sans-serif" font-size="72" font-weight="700" fill="#f5f7fa">samity-guard</text>
+  <text x="72" y="182" font-family="Segoe UI, Arial, sans-serif" font-size="30" fill="#c9a227">Audit the samity register before trust breaks</text>
+  <text x="72" y="232" font-family="Segoe UI, Arial, sans-serif" font-size="23" fill="#b8c4d8">Deposit arrears · duplicate receipts · overdue loans · kitty balance · profit share</text>
+  <text x="72" y="276" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#7f8fa8">Offline Python CLI for Bangladesh savings circles — by Abu Samet Ibna Haque</text>
+</svg>
